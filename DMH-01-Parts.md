@@ -21,6 +21,7 @@
 ## Parts
 
 - [ ] QMTech Cyclone V Dev Board w/ built-in SDRAM ([AliExpress](https://www.aliexpress.us/item/3256807184157012.html))
+- [ ] Heatsink(s) ([Amazon](https://www.amazon.com/gp/product/B0C7Z27Q3R))
 - [ ] 5" HDMI Display ([Amazon](https://www.amazon.com/gp/product/B0CP3DH3LN))
 - [ ] 10cm HDMI Ribbon Cable ([Amazon](https://www.amazon.com/dp/B0C36LYCV1))
 - [ ] Left Angled + Straight HDMI Ribbon Cable Connector ([Amazon](https://www.amazon.com/gp/product/B08C6YBD4C))
