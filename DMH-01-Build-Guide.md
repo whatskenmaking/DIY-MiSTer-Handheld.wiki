@@ -132,21 +132,25 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 ## Step 5: Install the Screen
 1. Attach the HDMI ribbon cable to the angled HDMI connector, and then carefully fold the ribbon cable back 180 degress, so that it touches the back of the connector's PCB.
 
-1. Use some kapton tape around the connector and the ribbon cable to keep the cable folded back and in place.
+2. Use some kapton tape around the connector and the ribbon cable to keep the cable folded back and in place.
 
-2. Solder JST connector power wires to the display:
-   - Red to USB casing.
-   - Black to the capacitor pad on the back of the screen, between the two micro USB ports.
+3. Trim down the female JST XH connector, so that the black wire is ~35mm and the red wire is ~25mm in length.
+
+4. On the LCD screen, solder the black wire of the JST XH cable to capacitor sitting between the ICs behind the micro USB ports. First, add a little bit of solder to the side of the capacitor that's closest to the micro USB ports and be careful not to bridge the capacitor when you solder on the wire.
+
+5. Solder the red wire of the JST XH cable to casing on the micro USB port. Be careful to ensure that you don't accidently solder the wire to any of the pins on the connector - only the casing.
 ![alt text](images/screen_jst.png)
 
-3. Plug the HDMI connector into the screen
+6. Plug the HDMI connector into the screen; it needs to attached before you drop the screen into the shell.
 ![alt text](images/hdmi_in_screen.png)
 
-4. Place the screen in the shell
+7. Place the screen in the shell. The mounting holes for the screen, should line up with the 4 holes in the in shell.
 ![alt text](images/screen_in_shell.png)
 
-5. Place the screen bracket over the screen, and secure it in place with 4 screws.
+8. Place the screen bracket over the screen. This bracket will keep the screen in place, and also provide mounts for the FGPA dev board and the various other modules needed for the handheld to function.
 ![alt text](images/screen_bracket_in_place.png)
+
+9. Secure the screen bracket in place with 4 screws.
 
 ---
 
