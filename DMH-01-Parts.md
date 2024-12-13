@@ -16,6 +16,7 @@
 - [ ] Hot glue stick
 - [ ] Solder
 - [ ] Kapton Tape ([Amazon](https://www.amazon.com/VCHOMY-Sublimation-Polyimide-Temperature-Insulation/dp/B0C9PMHWGS))
+- [ ] Heat Shrink Tube (various sizes)
 
 ## Parts
 
