@@ -7,8 +7,11 @@
 3. Cut the PCB using the provided 3D cutting template. 
    - Snap the PCB into 4 pieces; keep the left, right, and bottom-center pieces.
 4. Scrape the solder mask off traces for buttons and ground connections using a scratch pen in the following locations:
+ 	- ABXY PCB:	![alt text](images/abxy_solder_mask_scraped.png)
 
-[TODO INSERT PHOTO]
+	- Start/Select PCB: ![alt text](images/st_sel_solder_mask_scraped.png)
+
+	- D-Pad PCB: ![alt text](images/dpad_solder_mask_scraped.png)
 
 ---
 
@@ -20,13 +23,13 @@
 ---
 
 ## Step 3: Assemble the Right Controller
-1. Attach the ABXY button PCB to the flat side of the right controller bracket using double-sided tape:
+1. Attach the ABXY button PCB and the Start/Select PCB to the flat side of the right controller bracket using double-sided tape. The holes in the bracket should align with the holes in the PCB.
 
-[TODO INSERT PHOTO]
+![alt text](images/right_pcbs_attached_to_bracket.png)
 
 2. Insert the Pro Micro MCU into the other side of the bracket
 
-[TODO INSERT PHOTO]
+![alt text](images/pro_micro_mounted.png)
 
 3. Tin the exposed traces that you scratched off earlier, and solder wires to them with the following colors:
 	- X Button: Blue
@@ -127,7 +130,9 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 ---
 
 ## Step 5: Install the Screen
-1. Attach the HDMI ribbon cable to the angled HDMI connector.
+1. Attach the HDMI ribbon cable to the angled HDMI connector, and then carefully fold the ribbon cable back 180 degress, so that it touches the back of the connector's PCB.
+
+1. Use some kapton tape around the connector and the ribbon cable to keep the cable folded back and in place.
 
 2. Solder JST connector power wires to the display:
    - Red to USB casing.
