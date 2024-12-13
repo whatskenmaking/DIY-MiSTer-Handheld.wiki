@@ -155,12 +155,32 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 ---
 
 ## Step 6: Prepare the USB Hub
-1. Remove from shell
-1. Desolder uplink port
-1. Desolder both side ports
-1. Trim the left edge
-1. Remove wires from leftover uplink connector
-1. Attach new wires to uplink connector and set aside
+1. Using a pry bar, pry open the shell of the USB 2.0 hub, and remove the U-shaped PCB.
+![alt text](images/usb_pcb-removed.png)
+
+1. Use your soldering iron to heat up the solder joints that connect the uplink port to the PCB, and remove the connector. Set this connector aside for a moment - you'll need it again shortly.
+![alt text](images/desolder_usb_uplink.png)
+
+1. Next, you'll need to remove the two outward facing USB ports on the side of the USB hub board. What follows is the simplest method for accomplishing this. First, add some fresh solder to the connector's solder joints.
+![alt text](images/add_solder_usb.png)
+
+1. Grip the connector with a pair of pliers, and gently pull it away from the board, while running your soldering iron across the pins connectors. After a few seconds the connector should just slide right out.
+![alt text](images/pulling_usb_connector.png)
+
+1. Repeat the same process with the USB connector on the other side of the USB hub board. After you're done, you should only have the top 2 USB ports remaining on the board.
+![alt text](images/depopulated_usb_hub.png)
+
+1. Next, you'll need to trim off the bottom left edge of the PCB, between the bottom two pins. Start by scoring it with a hobby knife, and then cut it off with your cutters.
+![alt text](images/trim_usb_board.png)
+
+1. Take out the uplink connector that your removed earlier, and remove it from it's small grey shell. Then, desolder the short wires that are attached to its pins.
+![alt text](images/remove_wires_from_usb_uplink.png)
+
+1. Cut 4 new 30AWG stranded wires to ~100mm each, using the following colors: Red, Black, Green, and Blue. Solder these wires to the USB uplink connector in the order shown:
+![alt text](images/new_wires_on_usb_uplink.png)
+
+1. Position the wires at a 90-degree angle from the connector, and add a piece of heat shrink tubing to hold them in place. You can then set this connector aside; you'll be using it again shortly.
+![alt text](images/usb_uplink_heatshrink.png)
 
 ## Step 7: Prepare the Power Switch
 1. Solder 2 black wires to center power switch contact
