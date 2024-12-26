@@ -2,6 +2,11 @@
 > //Ken
 
 ## Step 1: Prepare the Controller
+For this step, you'll need:
+- [ ] Super Famicom Controller
+- [ ] Controller Cutting Template
+- [ ] Scratch Pen
+
 1. Open the Super Famicom controller and remove the PCB.
 2. Desolder the connector and shift register(s)
 3. Cut the PCB using the provided 3D cutting template. 
@@ -164,7 +169,7 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 1. Next, you'll need to remove the two outward facing USB ports on the side of the USB hub board. What follows is the simplest method for accomplishing this. First, add some fresh solder to the connector's solder joints.
 ![alt text](images/add_solder_usb.png)
 
-1. Grip the connector with a pair of pliers, and gently pull it away from the board, while running your soldering iron across the pins connectors. After a few seconds the connector should just slide right out.
+1. Grip the connector with a pair of pliers, and gently pull it away from the board, while running your soldering iron across the pins' connectors. After a few seconds the connector should just slide right out.
 ![alt text](images/pulling_usb_connector.png)
 
 1. Repeat the same process with the USB connector on the other side of the USB hub board. After you're done, you should only have the top 2 USB ports remaining on the board.
@@ -173,7 +178,7 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 1. Next, you'll need to trim off the bottom left edge of the PCB, between the bottom two pins. Start by scoring it with a hobby knife, and then cut it off with your cutters.
 ![alt text](images/trim_usb_board.png)
 
-1. Take out the uplink connector that your removed earlier, and remove it from it's small grey shell. Then, desolder the short wires that are attached to its pins.
+1. Take out the uplink connector that you removed earlier, and remove it from it's small grey shell. Then, desolder the short wires that are attached to its pins.
 ![alt text](images/remove_wires_from_usb_uplink.png)
 
 1. Cut 4 new 30AWG stranded wires to ~100mm each, using the following colors: Red, Black, Green, and Blue. Solder these wires to the USB uplink connector in the order shown:
@@ -183,42 +188,125 @@ In this step, use single-stand, 30 AWG wire. Make sure the wire you solder to th
 ![alt text](images/usb_uplink_heatshrink.png)
 
 ## Step 7: Prepare the Power Switch
-1. Solder 2 black wires to center power switch contact
-1. Solder 1 green wire to other contact
+For this step, you'll need:
+
+- [ ] Power Switch
+- [ ] 30AWG Stranded Wire - Black
+- [ ] 30AWG Stranded Wire - Green
+
+1. Cut 2 pieces of black wire and 1 piece of green wire to ~50mm.
+
+1. Solder the two black wires to center contact on the power switch
+![alt text](images/pwr_sw_center_wires.jpg)
+
+1. Solder the green wire to one of the other contacts (it doesn't matter which one). Please note that I'm using a black wire in the picture below, but you should use a green wire so you can distinguish the wires connected to the power switch in a later step.
+![alt text](images/pwr_sw_solder_grn.jpg)
 
 ## Step 8: Prepare Audio Amp Module
-1. Remove headers and connectors from the PAM8403 module.
+For this step, you'll need:
+
+- [ ] Stereo Amp Module
+
+1. Secure the amp module upside down into a vise.
+![alt text](images/audio_brd_vise.jpg)
+
+1. Add some fresh solder to the solder joints of the male pin header.
+![alt text](images/audio_brd_solder.jpg)
+
+1. Move your iron back and forth across the solder joints, while pulling down on the pin header with pliers. After a few seconds, the header will loosen and disengage.
+![alt text](images/audio_brd_header_out.jpg)
+
+1. Use some desoldering wick to clean up the excess solder from the plated through-holes.
+![alt text](images/audio_brd_wick.jpg)
+
+1. Repeat the same procedure to remove the two green screw terminals.
+![alt text](images/audio_brd_screw_terminals.jpg)
+
 
 ## Step 9: Install and Wire Modules
-1. Install boost/charge module into shell, screw left side
-1. Slide amp into the shell, next to the power module
-1. Screw down
-1. Install USB hub into shell
-1. 2 red wires to +5 on boost controller
-1. Attach 1 red wire to VCC on amp
-1. Trim female JST connector for battery
-1. Solder battery JST to battery terminals on charge controller
-1. Install power switch with bracket
-1. 1 middle wire from switch to amp ground
-1. Green wire to boost ground
-1. Audio wires to amp
-	- INR - White
-	- GND - Green
-	- INL - Yellow
+For this step, you'll need:
+- [ ] Power Module
+- [ ] Stereo Audio Amp Module
+- [ ] USB Hub Module
+- [ ] Battery JST Connector
+- [ ] 30AWG Stranded Wire - White, Green, and Yellow
+- [ ] 2x5 Female Header
+- [ ] 2 x 4mm M2 Screws
+- [ ] 2 x 8mm M2 Screws
+
+1. Install the power module by positioning the USB-C port into the edge of the shell, and pressing the module into the cavity. Once there, place a 4mm M2 screw into the left side.
+![alt text](images/install_boost.jpg)
+
+1. Slide the audio amplifier module into the cavity next to the power module. Push it all the way in so that the dial extends through the slot and protrudes through the shell's wall. You should be able to freely turn the dial without it rubbing against the shell. If it does rub, make sure the module is fully seated against the screen bracket.
+![alt text](images/install_amp.jpg)
+
+1. Place another 4mm M2 screw in between the power module and the audio amplifier module.
+![alt text](images/screw_amp.jpg)
+
+1. Install the USB hub by placing the two external facing USB ports into the slots of the shell, and seating the USB hub flat into the bracket. The hub will be a little loose, but this is expected and will be resolved when the top bracket is installed later.
+![alt text](images/install_usb_hub.jpg)
+
+1. Combine two red wires (approximately 100mm in length) by twisting and soldering the ends together.
+![alt text](images/twist_solder_red.jpg)
+
+1. Solder combined red wires to +5V plated through-hole on the power module.
+![alt text](images/solder_red_5v.jpg)
+
+1. Cut down one of the red wires to an appropriate length, and solder it onto the VCC pad on the audio amplifer.
+![alt text](images/solder_red_vcc_amp.jpg)
+
+1. Trim female JST connector for battery, so that the black wire is 35mm long, and the red wire is 30mm long. This is needed so the battery connector can be installed in parallel with the edge of the module.
+![alt text](images/trim_batt_jst.jpg)
+
+1. Solder the red wire of the battery connector to the positive (+) battery terminal (indicated with a battery icon) on power module.
+![alt text](images/solder_plus_batt.jpg)
+
+1. Solder the black wire to the negative (-) terminal on the power module.
+![alt text](images/solder_minus_batt.jpg)
+
+1. Place the power switch into the housing to the left of the power module. The switch should stick out through the hole in the top side of the shell.
+![alt text](images/place_pwr_sw.jpg)
+
+1. Place the power switch bracket over the power switch, so that it holds the switch in place against the inside wall of the shell. Screw it down with two 8mm M2 screws.
+![alt text](images/pwr_sw_bracket.jpg)
+
+1. Trim down one of the black wires from the power switch and solder it to the GND pad on the audio amplifier module that's closest to the VCC pad.
+![alt text](images/amp_gnd.jpg)
+
+1. Trim and solder the green wire from the power switch to the -5V pad on the power module. Please note, the photo below shows a black wire, but please ignore this and use the green wire.
+![alt text](images/power_gnd.jpg)
+
+1. Strip and solder approximately 200mm of wire to the audio amplifier at the following pads:
+	- INR: White Wire
+	- GND (Closest to the dial): Green Wire
+	- INL: Yellow Wire
+
+	![alt text](images/audio_wire.jpg)
+
 1. Audio wires to 3.5mm jack in screen - Green (closest to port), white, and yellow
+![alt text](images/headphone_jack_wires.jpg)
 1. bend back pins on 2x5 header
-1. Crimp together and solder two upper left pins (1 &2)
+![alt text](images/bend_header_pins.jpg)
+1. Crimp together and solder two upper left pins (1 & 2)
+![alt text](images/crimp_header_pins.jpg)
 1. Remove other pins (3, 4, 5, 10)
+![alt text](images/remove_header_pins.jpg)
 1. Place on GPIO, starting at 5th from the right with soldered pins outward from board
+
 1. Other middle black wire from power switch to crimped pins on header
+
 1. Other red wire from boost module to pin 9 on header
+
 1. System buttons to header:
 	- Pin 8: Green
 	- Pin 7: Yellow
 	- Pin 6: Blue
 	- Pin 1/2: Black
+
 1. Remove connector from QMTech, and crimp back pins
+
 1. Secure with hot glue
+
 1. Extend speaker wires and attach to amp
 
 ## Step 10: Wire the Controller USB Uplink

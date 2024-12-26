@@ -7,6 +7,7 @@
 - [ ] Xacto/hobby knife
 - [ ] Abrasive Pen for scraping off solder mask (I prefer steel, but fiberglass will also work)
 - [ ] Hot Glue Gun
+- [ ] Small Vise or Helping Hands
 
 ## Consumable Parts
 - [ ] Double-sided tape
