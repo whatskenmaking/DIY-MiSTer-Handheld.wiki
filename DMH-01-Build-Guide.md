@@ -283,25 +283,39 @@ For this step, you'll need:
 
 	![alt text](images/audio_wire.jpg)
 
-1. Audio wires to 3.5mm jack in screen - Green (closest to port), white, and yellow
+1. Trim and solder the other end of the audio wires to the 3.5mm headphone jack on the back of the screen. The green wire goes on the metal contact closest to the opening on the connector, the white wire connects to the center contact, and the yellow wire on the contact closest to the inside of the device.
 ![alt text](images/headphone_jack_wires.jpg)
-1. bend back pins on 2x5 header
+
+1. Take out the 2x5 female header block, and bend back each row of pins at a 90-degree angle, as shown in the following photo:
 ![alt text](images/bend_header_pins.jpg)
-1. Crimp together and solder two upper left pins (1 & 2)
+
+1. Using a pair of pliers, crimp together the first and second pin on the header, and solder them to one another. These two pins need to be bridged when connected to the FPGA board.
 ![alt text](images/crimp_header_pins.jpg)
-1. Remove other pins (3, 4, 5, 10)
-![alt text](images/remove_header_pins.jpg)
-1. Place on GPIO, starting at 5th from the right with soldered pins outward from board
 
-1. Other middle black wire from power switch to crimped pins on header
+1. Use your pliers to remove the three pins next to the first two, and the pin directly across from the first pin, as shown in the following photo. You should be able to just pull these pins out of the header with your pliers. 
+![alt text](images/removed_pins.jpg)
 
-1. Other red wire from boost module to pin 9 on header
+1. Place the modified 2x5 header onto the GPIO1 on the QMTech FPGA board. The two pins that are soldered together should be on pins 10 and 12 of GPIO1, as shown in the picture.
+![alt text](images/headers_on_qmtech.jpg)
 
-1. System buttons to header:
-	- Pin 8: Green
-	- Pin 7: Yellow
-	- Pin 6: Blue
-	- Pin 1/2: Black
+1. Position the QMTech FPGA board next to the shell as shown in the following photo. This will help you judge the appropriate length of the wire that you're going to solder to the header block.
+![alt text](images/qmtech_next_to_shell.jpg)
+
+1. Trim and solder the 2nd black wire from the power switch to the two header pins that are crimped together.
+![alt text](images/black_to_header_pins.jpg)
+
+1. Trim and solder the other red wire from the power module to the header pin directly across from the crimped pins.
+![alt text](images/header_block_red.jpg)
+
+1. Solder the green, yellow, and blue wires from the system buttons to the remaining pins on the header block:
+	- Solder the Green wire next to the red wire
+	- Solder the Yellow wire next to the green wire
+	- Solder the Blue wire to the last pin on the end
+
+	![alt text](images/header_sys_buttons.jpg)
+
+1. Solder the black wire from the system buttons to the same crimped pins on the header block that the other black wire is attached to.
+![alt text](images/header_sys_gnd.jpg)
 
 1. Remove connector from QMTech, and crimp back pins
 
