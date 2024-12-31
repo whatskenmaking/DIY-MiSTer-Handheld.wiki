@@ -18,6 +18,7 @@
 - [ ] Solder
 - [ ] Kapton Tape ([Amazon](https://www.amazon.com/VCHOMY-Sublimation-Polyimide-Temperature-Insulation/dp/B0C9PMHWGS))
 - [ ] Heat Shrink Tube (various sizes)
+- [ ] Desoldering braid
 
 ## Parts
 
@@ -41,4 +42,6 @@
 - [ ] NFC Reader ([Amazon](https://www.aliexpress.us/item/3256806111607728.html))
 - [ ] 3 Tact Switches ([Amazon](https://www.amazon.com/uxcell-6x6x5mm-Momentary-Button-Tactile/dp/B07HCFM3H1))
 - [ ] Power Switch ([Amazon](https://www.amazon.com/Uxcell-a16111900ux0131-Position-Miniature-Latching/dp/B01NBVGPH5))
-- [ ] Screw Kit ([Amazon](https://www.amazon.com/gp/product/B08KXTH4SW))
+- [ ] Screw Kit that contains ([Amazon](https://www.amazon.com/gp/product/B08KXTH4SW))
+    - [ ] M2 Screws - 8mm (6), 6mm (4), 4mm (7)
+    - [ ] M2.5 Screws - 8mm (4), 10mm (4)  
